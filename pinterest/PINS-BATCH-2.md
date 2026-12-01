@@ -1,11 +1,11 @@
-# Pinterest Pins — Batch 2 (11 pins, 11 articles × 1 design + 1 alternate)
+# Pinterest Pins, Batch 2 (11 pins, 11 articles × 1 design + 1 alternate)
 
-## Posting rhythm — read first
+## Posting rhythm, read first
 - Start batch 2 **after batch 1 is finished**, and keep the same pace: **2–3 pins per day**, spread through the day.
-- Use a **fresh image every time** — every pin here is a new graphic, including pin-21, a brand-new scene for the under-$25 roundup (batch 1's two pins for that article were crops of one photo).
+- Use a **fresh image every time**, every pin here is a new graphic, including pin-21, a brand-new scene for the under-$25 roundup (batch 1's two pins for that article were crops of one photo).
 - **Never repost the identical image** from batch 1 or this batch.
 - Suggested order (mixes boards and topics): pin-11 → pin-16 → pin-19 on day 1, then pin-12 → pin-17 → pin-20, then pin-13 → pin-15 → pin-21, then pin-14 → pin-18.
-- Always paste the **destination URL** exactly as listed — it points to the live article.
+- Always paste the **destination URL** exactly as listed, it points to the live article.
 
 Boards used in this batch:
 - **Small Kitchen Organization & Storage Ideas** (pins 11–14, 21)
@@ -14,7 +14,7 @@ Boards used in this batch:
 
 ---
 
-## Pin 11 — `pins/pin-11.jpg`
+## Pin 11, `pins/pin-11.jpg`
 - **Article:** Pantry Organization in a Rental: No Drilling, No Built-Ins
 - **Board:** Small Kitchen Organization & Storage Ideas
 - **Pin title:** Pantry Organization for Rentals: No-Drill Shelves, Baskets & Labels
@@ -22,7 +22,7 @@ Boards used in this batch:
 - **Destination URL:** https://smallhomehq.pages.dev/blog/pantry-organization-rental-no-drilling/
 - **Topics/tags:** pantry organization · rental kitchen ideas · no drill storage · small kitchen storage · apartment organization
 
-## Pin 12 — `pins/pin-12.jpg`
+## Pin 12, `pins/pin-12.jpg`
 - **Article:** The Best Way to Store Pots and Pans in a Deep Cabinet
 - **Board:** Small Kitchen Organization & Storage Ideas
 - **Pin title:** Pots and Pans Storage: File Them Upright in a Deep Cabinet
@@ -30,7 +30,7 @@ Boards used in this batch:
 - **Destination URL:** https://smallhomehq.pages.dev/blog/store-pots-and-pans-deep-cabinet/
 - **Topics/tags:** pots and pans storage · kitchen cabinet organization · deep cabinet ideas · small kitchen organization · lid storage
 
-## Pin 13 — `pins/pin-13.jpg`
+## Pin 13, `pins/pin-13.jpg`
 - **Article:** Small Countertop Organization: The 5-Zone Method for Tiny Counters
 - **Board:** Small Kitchen Organization & Storage Ideas
 - **Pin title:** Countertop Organization: The 5-Zone Method for Small Kitchens
@@ -38,23 +38,23 @@ Boards used in this batch:
 - **Destination URL:** https://smallhomehq.pages.dev/blog/small-countertop-organization-five-zones/
 - **Topics/tags:** countertop organization · small kitchen ideas · kitchen zones · tiny kitchen storage · declutter kitchen counters
 
-## Pin 14 — `pins/pin-14.jpg`
+## Pin 14, `pins/pin-14.jpg`
 - **Article:** Knife Storage Without a Knife Block: Drawer, Magnetic Strip, and In-Drawer Tray Compared
 - **Board:** Small Kitchen Organization & Storage Ideas
 - **Pin title:** Knife Storage Ideas Without a Knife Block (3 Options Compared)
-- **Description:** A knife block eats counter space a small kitchen cannot spare. This knife storage comparison weighs three block-free options — an in-drawer tray, a magnetic strip and a simple drawer insert — by space, safety, cost pattern and renter-friendliness. Learn which suits a kitchen with only a few drawers, which to avoid with kids in the house, and how blade guards protect edges in a shared drawer. Click through for the full comparison. Save it before you shop.
+- **Description:** A knife block eats counter space a small kitchen cannot spare. This knife storage comparison weighs three block-free options, an in-drawer tray, a magnetic strip and a simple drawer insert, by space, safety, cost pattern and renter-friendliness. Learn which suits a kitchen with only a few drawers, which to avoid with kids in the house, and how blade guards protect edges in a shared drawer. Click through for the full comparison. Save it before you shop.
 - **Destination URL:** https://smallhomehq.pages.dev/blog/knife-storage-without-knife-block/
 - **Topics/tags:** knife storage · kitchen drawer organization · magnetic knife strip · small kitchen storage · counter space savers
 
-## Pin 15 — `pins/pin-15.jpg`
+## Pin 15, `pins/pin-15.jpg`
 - **Article:** How to Clean a Burnt Stainless-Steel Pan Without Scratching It
 - **Board:** Cleaning Routines & Small Home Cleaning Tips
 - **Pin title:** Burnt Pan Rescue: Clean Stainless Steel Without Scratching It
-- **Description:** A burnt stainless-steel pan is not ruined — it needs patience, not steel wool. This cleaning guide uses a baking soda paste, gentle heat and soaking time to lift burnt-on food while keeping the finish scratch-free. Step by step: what to do first, how long to let the paste work, and the scrubbers that are safe versus the ones that damage the pan for good. One product at a time, no harsh mixing. Save this for the next scorched dinner. Click through for the step-by-step.
+- **Description:** A burnt stainless-steel pan is not ruined, it needs patience, not steel wool. This cleaning guide uses a baking soda paste, gentle heat and soaking time to lift burnt-on food while keeping the finish scratch-free. Step by step: what to do first, how long to let the paste work, and the scrubbers that are safe versus the ones that damage the pan for good. One product at a time, no harsh mixing. Save this for the next scorched dinner. Click through for the step-by-step.
 - **Destination URL:** https://smallhomehq.pages.dev/blog/clean-burnt-stainless-steel-pan/
 - **Topics/tags:** burnt pan cleaning · stainless steel pan care · baking soda cleaning · kitchen cleaning tips · how to clean pans
 
-## Pin 16 — `pins/pin-16.jpg`
+## Pin 16, `pins/pin-16.jpg`
 - **Article:** How to Get Hard-Water Stains Off a Shower Door
 - **Board:** Cleaning Routines & Small Home Cleaning Tips
 - **Pin title:** Hard Water Stains on Shower Doors: How to Remove Them Safely
@@ -62,7 +62,7 @@ Boards used in this batch:
 - **Destination URL:** https://smallhomehq.pages.dev/blog/hard-water-stains-shower-door/
 - **Topics/tags:** hard water stains · shower door cleaning · bathroom cleaning tips · limescale removal · glass shower door
 
-## Pin 17 — `pins/pin-17.jpg`
+## Pin 17, `pins/pin-17.jpg`
 - **Article:** The 20-Minute Weekly Bathroom Reset Routine
 - **Board:** Cleaning Routines & Small Home Cleaning Tips
 - **Pin title:** Bathroom Cleaning Routine: The 20-Minute Weekly Reset
@@ -70,7 +70,7 @@ Boards used in this batch:
 - **Destination URL:** https://smallhomehq.pages.dev/blog/weekly-bathroom-reset-routine/
 - **Topics/tags:** bathroom cleaning routine · weekly cleaning schedule · 20 minute cleaning · small bathroom tips · cleaning checklist
 
-## Pin 18 — `pins/pin-18.jpg`
+## Pin 18, `pins/pin-18.jpg`
 - **Article:** How to Clean Grout Without Bleach
 - **Board:** Cleaning Routines & Small Home Cleaning Tips
 - **Pin title:** Grout Cleaning Without Bleach: A Simple Paste That Works
@@ -78,15 +78,15 @@ Boards used in this batch:
 - **Destination URL:** https://smallhomehq.pages.dev/blog/clean-grout-without-bleach/
 - **Topics/tags:** grout cleaning · no bleach cleaning · bathroom tile cleaning · baking soda paste · eco cleaning tips
 
-## Pin 19 — `pins/pin-19.jpg`
+## Pin 19, `pins/pin-19.jpg`
 - **Article:** Closet Organization for Renters: No-Drill, Deposit-Safe
 - **Board:** Small Space Organization for Renters
 - **Pin title:** Closet Organization for Renters: No-Drill & Deposit-Safe Ideas
-- **Description:** Closet organization that your landlord would approve of: freestanding rails, over-door hooks, shelf dividers and stackable boxes — nothing drilled, nothing glued. This renter closet guide starts with measuring your real closet, then builds zones for daily wear, work clothes and storage up top. Every piece lifts out on moving day, so your deposit stays safe. Perfect for apartments and house shares. Save this before your next wardrobe sort-out. Start today.
+- **Description:** Closet organization that your landlord would approve of: freestanding rails, over-door hooks, shelf dividers and stackable boxes, nothing drilled, nothing glued. This renter closet guide starts with measuring your real closet, then builds zones for daily wear, work clothes and storage up top. Every piece lifts out on moving day, so your deposit stays safe. Perfect for apartments and house shares. Save this before your next wardrobe sort-out. Start today.
 - **Destination URL:** https://smallhomehq.pages.dev/blog/closet-organization-renters-no-drill/
 - **Topics/tags:** closet organization · renter friendly storage · no drill closet · apartment closet ideas · deposit safe organizing
 
-## Pin 20 — `pins/pin-20.jpg`
+## Pin 20, `pins/pin-20.jpg`
 - **Article:** Entryway Organization for a Hallway With No Closet
 - **Board:** Small Space Organization for Renters
 - **Pin title:** Entryway Organization Ideas for a Hallway With No Closet
@@ -94,18 +94,18 @@ Boards used in this batch:
 - **Destination URL:** https://smallhomehq.pages.dev/blog/entryway-organization-hallway-no-closet/
 - **Topics/tags:** entryway organization · small hallway ideas · no closet solutions · apartment entryway · shoe and coat storage
 
-## Pin 21 — `pins/pin-21.jpg`
+## Pin 21, `pins/pin-21.jpg`
 - **Article:** Small Kitchen Storage Finds That Usually Cost Under $25
 - **Board:** Small Kitchen Organization & Storage Ideas
 - **Pin title:** Budget Kitchen Storage: Finds That Usually Cost Under $25
-- **Description:** A brand-new look at the under-$25 storage roundup: the two-tier rack, oil turntable, woven baskets and drawer dividers our kitchen guides actually rely on, styled on one counter. Every type listed is typically found under $25 at big-box and discount stores, with prices varying by store and season — so measure first, then shop the type that fits. No brands, no hype, just the finds that earn their space. Save this hub for later. Click through to browse all 11 finds.
+- **Description:** A brand-new look at the under-$25 storage roundup: the two-tier rack, oil turntable, woven baskets and drawer dividers our kitchen guides actually rely on, styled on one counter. Every type listed is typically found under $25 at big-box and discount stores, with prices varying by store and season, so measure first, then shop the type that fits. No brands, no hype, just the finds that earn their space. Save this hub for later. Click through to browse all 11 finds.
 - **Destination URL:** https://smallhomehq.pages.dev/blog/small-kitchen-storage-finds-under-25/
 - **Topics/tags:** budget kitchen storage · storage finds under $25 · small kitchen organization · spice rack ideas · kitchen counter styling
 
 ---
 
 ## Production notes (for Luna / future batches)
-- Same design system as batch 1: hero scene + cream bottom band, or alternate scene + terracotta top band; title hooks rendered programmatically in Noto Sans Bold via `make_pins_batch2.py` (which reuses `make_pins.py` helpers) — never AI-rendered text, so spelling is exact.
+- Same design system as batch 1: hero scene + cream bottom band, or alternate scene + terracotta top band; title hooks rendered programmatically in Noto Sans Bold via `make_pins_batch2.py` (which reuses `make_pins.py` helpers), never AI-rendered text, so spelling is exact.
 - Fresh alternate scenes generated this batch (in `raw/`): burnt pan rescue (pin-15), hard-water shower door (pin-16), grout paste close-up (pin-18), and the dedicated storage-finds scene batch 1 was missing (pin-21). The other 7 pins use their article hero photos with the opposite band style where batch 1 set a precedent.
-- The shower-door scene reads as the "problem" shot (cloudy, spotted glass with spray bottle and cloth ready) — intentional for a cleaning pin; the article covers the fix.
-- Pin-17's hero photo contains tiny, unreadable spray-bottle labels inherent to the photo — no logos or legible words.
+- The shower-door scene reads as the "problem" shot (cloudy, spotted glass with spray bottle and cloth ready), intentional for a cleaning pin; the article covers the fix.
+- Pin-17's hero photo contains tiny, unreadable spray-bottle labels inherent to the photo, no logos or legible words.
