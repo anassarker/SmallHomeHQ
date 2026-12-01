@@ -21,7 +21,7 @@ Small kitchen organization, rental-friendly cleaning systems & small-space stora
 
 ## Website
 ```
-https://aged-brook-cd2d.rihankhan36410.workers.dev
+https://smallhomehq.pages.dev
 ```
 Use this same URL when claiming the website (Settings → Claim). Claim method if offered: add the HTML meta tag — send the tag to Luna and it will be added to the site's `<head>` in the next rebuild, or use the file-upload option if Pinterest offers one for this domain.
 

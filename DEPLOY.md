@@ -7,7 +7,7 @@ traffic, any future ad earnings, and the domain belong to the owner.
 You do **not** need to know how to code. Total time: about 15–20 minutes.
 
 > **Free-domain phase:** SITE_URL currently points at the workers.dev
-> address (`https://aged-brook-cd2d.rihankhan36410.workers.dev`). When the
+> address (`https://smallhomehq.pages.dev`). When the
 > .com is registered, change SITE_URL back to https://smallhomehq.com in
 > src/config.ts, rebuild, redeploy, and attach the custom domain in
 > Cloudflare.
