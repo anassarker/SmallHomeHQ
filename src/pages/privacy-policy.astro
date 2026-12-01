@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME, CONTACT_EMAIL_PLACEHOLDER } from '../config';
+---
+<BaseLayout title="Privacy Policy" description={`How ${SITE_NAME} handles your information.`} path="/privacy-policy/">
+  <section class="wrap" style="padding-top:40px;">
+    <h1>Privacy Policy</h1>
+    <p class="article-meta">Last updated: 30 November 2026. This policy will be updated before advertising or email signup goes live, and the date above will change when it does.</p>
+
+    <h2>Who we are</h2>
+    <p>{SITE_NAME} is a small-space home organisation website. Questions about this policy: {CONTACT_EMAIL_PLACEHOLDER}.</p>
+
+    <h2>What we collect</h2>
+    <ul>
+      <li><strong>Right now:</strong> this site is a static website. It has no user accounts, no comment system, and its email form does not send or store anything yet.</li>
+      <li><strong>Hosting logs:</strong> our hosting provider may process standard technical logs (such as IP address and browser type) to deliver and secure the site.</li>
+      <li><strong>If you email us:</strong> we receive your email address and message, and use them only to reply.</li>
+    </ul>
+
+    <h2>Cookies and advertising (planned)</h2>
+    <p>We plan to use Google AdSense to show ads. When that goes live, Google and its partners may use cookies to serve ads based on your visits to this and other sites. You can opt out of personalised advertising in Google's Ads Settings, and this page will be updated with full details before ads are enabled. We will also add a cookie-consent notice for visitors in the UK, EU and other regions that require one.</p>
+
+    <h2>Affiliate links (planned)</h2>
+    <p>Some future links may be affiliate links. Retailers may use cookies to attribute a purchase to this site. See our <a href="/affiliate-disclosure/">Affiliate Disclosure</a>.</p>
+
+    <h2>Your choices</h2>
+    <p>You can ask us what personal information we hold about you (for example, an email you sent us), and ask us to delete it, by contacting us at the address above. We do not sell personal information.</p>
+
+    <h2>Children</h2>
+    <p>This site is written for adult householders and is not directed at children.</p>
+  </section>
+</BaseLayout>

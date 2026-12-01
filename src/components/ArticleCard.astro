@@ -1,0 +1,14 @@
+---
+import { Image } from 'astro:assets';
+import { pillarBySlug } from '../data/pillars';
+interface Props { post: any }
+const { post } = Astro.props;
+const pillar = pillarBySlug(post.data.pillar);
+const { heroImage, heroAlt } = post.data;
+---
+<a class="card" href={`/blog/${post.id}/`}>
+  {heroImage && <Image class="card-thumb" src={heroImage} alt={heroAlt} width={640} loading="lazy" />}
+  <span class="kicker">{pillar.name}</span>
+  <h3>{post.data.title}</h3>
+  <p>{post.data.description}</p>
+</a>

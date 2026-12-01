@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME } from '../config';
+---
+<BaseLayout title="About" description={`About ${SITE_NAME}: who we are, how our guides are made, and what we will never fake.`} path="/about/">
+  <section class="wrap" style="padding-top:40px;">
+    <h1>About {SITE_NAME}</h1>
+    <p>{SITE_NAME} helps people in small and rented homes — in the US, UK, Canada and Australia — set up kitchens, cleaning routines and storage systems that fit the space they actually have. Our promise is in the name of the site: a small home, sorted.</p>
+
+    <h2>How our guides are made</h2>
+    <p>We are open about our process. Our guides are <strong>researched and drafted with AI assistance, then human-reviewed</strong> for accuracy, safety and usefulness before anything is published. We check product types against manufacturer and retailer information, and we re-check guides when details change.</p>
+
+    <h2>What we will never do</h2>
+    <ul>
+      <li>We do not claim to have personally tested products we have not tested. Where a guide compares product <em>types</em>, it says so, and compares features and trade-offs — not invented hands-on results.</li>
+      <li>We do not invent prices, dimensions, ratings or review scores. If a detail matters, measure or check it against the listing for your country before you buy.</li>
+      <li>We do not use fake author personas or fake credentials. There is no invented “expert” behind this site.</li>
+      <li>We never recommend unsafe cleaning practices, and we never suggest mixing cleaning chemicals.</li>
+    </ul>
+
+    <h2>How the site earns money</h2>
+    <p>Like most independent sites, {SITE_NAME} plans to earn from display advertising and, in future, affiliate links — always labelled, as explained in our <a href="/affiliate-disclosure/">Affiliate Disclosure</a>. Recommendations are not for sale: a product type earns its place by fitting small spaces and rental rules, not by paying us.</p>
+
+    <h2>Start here</h2>
+    <p>New here? Begin with <a href="/categories/kitchen-systems/">Kitchen Systems</a>, or read our guide to <a href="/blog/under-sink-organizer-around-pipes/">under-sink storage that fits around pipes</a>.</p>
+  </section>
+</BaseLayout>

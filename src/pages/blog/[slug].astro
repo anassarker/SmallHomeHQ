@@ -1,0 +1,20 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content, headings } = await render(post);
+const all = await getCollection('blog');
+// Hub-and-spoke: siblings in the same pillar first, then fill with other posts.
+const siblings = all.filter((p) => p.id !== post.id && p.data.pillar === post.data.pillar);
+const others = all.filter((p) => p.id !== post.id && p.data.pillar !== post.data.pillar);
+const related = [...siblings, ...others].slice(0, 4);
+---
+<ArticleLayout post={post} headings={headings} related={related}>
+  <Content />
+</ArticleLayout>

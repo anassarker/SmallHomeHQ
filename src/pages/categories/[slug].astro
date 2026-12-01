@@ -1,0 +1,47 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { pillars, type Pillar } from '../../data/pillars';
+
+export async function getStaticPaths() {
+  return pillars.map((pillar) => ({ params: { slug: pillar.slug }, props: { pillar } }));
+}
+
+interface Props { pillar: Pillar }
+const { pillar } = Astro.props;
+const all = await getCollection('blog');
+const posts = all
+  .filter((p) => p.data.pillar === pillar.slug)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const others = pillars.filter((p) => p.slug !== pillar.slug);
+---
+<BaseLayout title={pillar.name} description={`${pillar.name}: ${pillar.tagline}. Small-space, rental-friendly guides.`} path={`/categories/${pillar.slug}/`}>
+  <section class="wrap" style="padding-top:40px;">
+    <p class="article-meta">Pillar hub</p>
+    <h1>{pillar.name}</h1>
+    <p style="font-size:1.1rem;">{pillar.tagline}.</p>
+    <p>{pillar.intro}</p>
+    <p><strong>Our rule:</strong> {pillar.promise}</p>
+
+    <h2>Guides in this pillar</h2>
+    {posts.length > 0 ? (
+      <div class="grid">
+        {posts.map((post) => <ArticleCard post={post} />)}
+      </div>
+    ) : (
+      <p>First guides for this pillar are in preparation and will appear here as they are published — we add articles one at a time, each human-reviewed, rather than filling pages in bulk.</p>
+    )}
+
+    <h2>Explore the other pillars</h2>
+    <div class="grid">
+      {others.map((p) => (
+        <a class="card" href={`/categories/${p.slug}/`}>
+          <span class="kicker">Pillar</span>
+          <h3>{p.name}</h3>
+          <p>{p.tagline}.</p>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

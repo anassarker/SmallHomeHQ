@@ -1,0 +1,61 @@
+---
+import { Image, getImage } from 'astro:assets';
+import BaseLayout from './BaseLayout.astro';
+import AdSlot from '../components/AdSlot.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { SITE_NAME } from '../config';
+import { pillarBySlug } from '../data/pillars';
+
+interface Props {
+  post: any;
+  headings: { depth: number; slug: string; text: string }[];
+  related: any[];
+}
+const { post, headings, related } = Astro.props;
+const { title, description, tldr, heroImage, heroAlt, pillar: pillarSlug, pubDate } = post.data;
+const pillar = pillarBySlug(pillarSlug);
+const toc = headings.filter((h) => h.depth === 2);
+const dateStr = pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+const ogImage = heroImage ? await getImage({ src: heroImage, width: 1200, format: 'jpg' }) : undefined;
+---
+<BaseLayout title={title} description={description} path={`/blog/${post.id}/`} type="article" image={ogImage?.src}>
+  <article class="wrap">
+    <p class="article-meta" style="margin-top:32px;">
+      <a href={`/categories/${pillar.slug}/`}>{pillar.name}</a> · {dateStr}
+    </p>
+    <h1>{title}</h1>
+    <div class="tldr"><strong>TL;DR</strong><p>{tldr}</p></div>
+
+    {heroImage && (
+      <figure class="hero-img">
+        <Image src={heroImage} alt={heroAlt} width={1200} loading="eager" fetchpriority="high" />
+      </figure>
+    )}
+
+    {toc.length > 0 && (
+      <nav class="toc" aria-label="Table of contents">
+        <strong>On this page</strong>
+        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+      </nav>
+    )}
+
+    <slot />
+
+    <AdSlot />
+
+    <div class="author-box">
+      <strong>About the {SITE_NAME} team</strong>
+      <p>Guides on {SITE_NAME} are researched and drafted with AI assistance, then human-reviewed for accuracy and safety before publishing. We do not invent product tests, prices, or personal experience — if we have not done something ourselves, we say so.</p>
+    </div>
+
+    {related.length > 0 && (
+      <section class="related">
+        <h2>Keep sorting</h2>
+        <div class="grid cols-2">
+          {related.map((r) => <ArticleCard post={r} />)}
+        </div>
+        <p style="margin-top:18px;">More in <a href={`/categories/${pillar.slug}/`}>{pillar.name}</a> — {pillar.tagline.toLowerCase()}.</p>
+      </section>
+    )}
+  </article>
+</BaseLayout>

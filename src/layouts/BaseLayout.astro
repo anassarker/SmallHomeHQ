@@ -1,0 +1,69 @@
+---
+import '../styles/global.css';
+import { SITE_NAME, SITE_URL, SITE_DESCRIPTION } from '../config';
+import { pillars } from '../data/pillars';
+
+interface Props {
+  title: string;
+  description?: string;
+  path?: string;
+  type?: string;
+  image?: string;
+}
+const { title, description = SITE_DESCRIPTION, path = '/', type = 'website', image } = Astro.props;
+const canonical = new URL(path, SITE_URL).href;
+const ogImage = image ? new URL(image, SITE_URL).href : undefined;
+const fullTitle = title === SITE_NAME ? `${SITE_NAME} — Small-space kitchen, cleaning & organisation` : `${title} | ${SITE_NAME}`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="p:domain_verify" content="36d2979007ee1512c37c126472cc9b43"/>
+    <meta name="google-site-verification" content="H_6dgBNcW7sYEw6J6RR4dJvgt8jo1Q2eMK7FvET87Ss" />
+    <meta name="google-site-verification" content="CRZynAsCZdcgI5Af5mhl2YHcaE7C6ktIIPrOblbhlSo" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    {ogImage && <meta name="twitter:image" content={ogImage} />}
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <slot name="head" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="bar">
+        <a class="logo" href="/">{SITE_NAME.split(' ').slice(0, -1).join(' ')} <span>{SITE_NAME.split(' ').slice(-1)}</span></a>
+        <nav class="main-nav" aria-label="Main">
+          {pillars.map((p) => <a href={`/categories/${p.slug}/`}>{p.name}</a>)}
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap-wide">
+        <nav aria-label="Footer">
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/privacy-policy/">Privacy Policy</a>
+          <a href="/affiliate-disclosure/">Affiliate Disclosure</a>
+          {pillars.map((p) => <a href={`/categories/${p.slug}/`}>{p.name}</a>)}
+        </nav>
+        <p>© {new Date().getFullYear()} {SITE_NAME}. Small-space, rental-friendly home systems — written with AI assistance and human review. We never claim to have tested products we have not tested.</p>
+      </div>
+    </footer>
+  </body>
+</html>

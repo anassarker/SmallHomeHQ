@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_NAME } from '../config';
+---
+<BaseLayout title="Affiliate Disclosure" description={`How ${SITE_NAME} uses (and will use) affiliate links, in plain language.`} path="/affiliate-disclosure/">
+  <section class="wrap" style="padding-top:40px;">
+    <h1>Affiliate Disclosure</h1>
+    <p class="article-meta">Last updated: 30 November 2026.</p>
+
+    <h2>The short version</h2>
+    <p>{SITE_NAME} is a reader-supported site. In future, some links to retailers may be affiliate links: if you buy through one, we may earn a small commission from the retailer at <strong>no extra cost to you</strong>. That is how we plan to keep the guides free.</p>
+
+    <h2>Current status</h2>
+    <p><strong>Right now, this site contains no affiliate links and earns no commissions.</strong> Product mentions in our guides are generic product types (for example, “a two-tier under-sink rack”), not paid placements. When affiliate links are added, pages containing them will say so at the top.</p>
+
+    <h2>Our rules</h2>
+    <ul>
+      <li>We never accept payment to recommend a product.</li>
+      <li>We do not publish fake reviews or claim hands-on testing we have not done.</li>
+      <li>Prices change constantly — always check the current price and dimensions on the retailer's page for your country before buying.</li>
+      <li>Commissions never change our “measure first” advice: if something will not fit your space, do not buy it, whoever sells it.</li>
+    </ul>
+
+    <h2>Regulatory note</h2>
+    <p>This disclosure is made in line with the US Federal Trade Commission's guidance on endorsements and testimonials (16 CFR Part 255) and equivalent advertising rules in the UK, Canada and Australia.</p>
+  </section>
+</BaseLayout>
