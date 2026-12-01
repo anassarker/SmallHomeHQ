@@ -9,7 +9,7 @@
   --muted: #5f6a5c; /* sage-grey for secondary text */
   --sage: #7a8b6f;
   --sage-soft: #e6ebdf;
-  --accent: #b5502a; /* terracotta — the only accent */
+  --accent: #b5502a; /* terracotta, the only accent */
   --accent-dark: #96421f;
   --border: #e3dacb;
   --radius: 14px;
@@ -80,7 +80,7 @@ a.card:hover { border-color: var(--accent); color: var(--text); }
 .strip { background: var(--surface-warm); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .sage-strip { background: var(--sage-soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 
-/* Hero images & card thumbnails — fixed 3:2 ratio reserves space before load (CLS-safe) */
+/* Hero images & card thumbnails, fixed 3:2 ratio reserves space before load (CLS-safe) */
 .hero-img { margin: 24px 0; }
 .hero-img img {
   display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover;
@@ -92,7 +92,7 @@ a.card:hover { border-color: var(--accent); color: var(--text); }
   border-bottom: 1px solid var(--border);
 }
 
-/* Email capture (placeholder — does not submit anywhere yet) */
+/* Email capture (placeholder, does not submit anywhere yet) */
 .email-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
 .email-box form { display: flex; gap: 10px; flex-wrap: wrap; }
 .email-box input[type="email"] {
@@ -100,7 +100,7 @@ a.card:hover { border-color: var(--accent); color: var(--text); }
 }
 .form-note { color: var(--muted); font-size: 0.9rem; margin-top: 10px; }
 
-/* Reserved ad slots — fixed dimensions, CLS-safe. NO ad code yet. */
+/* Reserved ad slots, fixed dimensions, CLS-safe. NO ad code yet. */
 .ad-slot {
   display: flex; align-items: center; justify-content: center;
   background: var(--surface-warm); border: 1px dashed var(--border); border-radius: 10px;

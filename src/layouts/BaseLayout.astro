@@ -13,7 +13,7 @@ interface Props {
 const { title, description = SITE_DESCRIPTION, path = '/', type = 'website', image } = Astro.props;
 const canonical = new URL(path, SITE_URL).href;
 const ogImage = image ? new URL(image, SITE_URL).href : undefined;
-const fullTitle = title === SITE_NAME ? `${SITE_NAME} — Small-space kitchen, cleaning & organisation` : `${title} | ${SITE_NAME}`;
+const fullTitle = title === SITE_NAME ? `${SITE_NAME}: Small-space kitchen, cleaning & organisation` : `${title} | ${SITE_NAME}`;
 ---
 <!doctype html>
 <html lang="en">
@@ -62,7 +62,7 @@ const fullTitle = title === SITE_NAME ? `${SITE_NAME} — Small-space kitchen, c
           <a href="/affiliate-disclosure/">Affiliate Disclosure</a>
           {pillars.map((p) => <a href={`/categories/${p.slug}/`}>{p.name}</a>)}
         </nav>
-        <p>© {new Date().getFullYear()} {SITE_NAME}. Small-space, rental-friendly home systems — written with AI assistance and human review. We never claim to have tested products we have not tested.</p>
+        <p>© {new Date().getFullYear()} {SITE_NAME}. Small-space, rental-friendly home systems, written with AI assistance and human review. We never claim to have tested products we have not tested.</p>
       </div>
     </footer>
   </body>
