@@ -1,7 +1,43 @@
 ---
-// Reserved ad placeholder, fixed dimensions so layout never shifts (CLS-safe).
-// No ad code lives here yet; AdSense slots replace this component after approval.
-interface Props { tall?: boolean; label?: string }
-const { tall = false, label = 'Advertisement' } = Astro.props;
+// Adsterra ad units for Small Home HQ (live since 2026-12-02).
+// variant 'banner' (default): responsive leaderboard pair — 728x90 on
+// desktop, 320x50 on mobile. variant 'native': native banner block.
+// The old placeholder props (tall, label) are still accepted so existing
+// usages keep working; 'native' renders the tall slot.
+interface Props { variant?: 'banner' | 'native'; tall?: boolean; label?: string }
+const { variant = 'banner' } = Astro.props;
 ---
-<div class={tall ? 'ad-slot tall' : 'ad-slot'} aria-hidden="true">{label}</div>
+{variant === 'native' ? (
+  <div class="ad-slot tall ad-real" aria-label="Advertisement">
+    <script is:inline async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/9dec3c23d4d29c979e631a8af84c7862"></script>
+    <div id="container-9dec3c23d4d29c979e631a8af84c7862"></div>
+  </div>
+) : (
+  <div class="ad-slot ad-real" aria-label="Advertisement">
+    <style is:global>@media (max-width:767px){.adx-d{display:none!important}}@media (min-width:768px){.adx-m{display:none!important}}</style>
+    <div class="adx-d">
+      <script is:inline>
+        atOptions = {
+          'key' : 'b6ec9f50f7c4020b8e42dfcb3209cadc',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script is:inline data-cfasync="false" src="https://bauval.org/22/b6ec9f50f7c4020b8e42dfcb3209cadc"></script>
+    </div>
+    <div class="adx-m">
+      <script is:inline>
+        atOptions = {
+          'key' : '7ab5ed0d894e33db93816ac902ca4906',
+          'format' : 'iframe',
+          'height' : 50,
+          'width' : 320,
+          'params' : {}
+        };
+      </script>
+      <script is:inline data-cfasync="false" src="https://bauval.org/22/7ab5ed0d894e33db93816ac902ca4906"></script>
+    </div>
+  </div>
+)}

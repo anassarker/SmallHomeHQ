@@ -108,6 +108,8 @@ a.card:hover { border-color: var(--accent); color: var(--text); }
   margin: 28px auto; width: 100%; max-width: 728px; height: 120px; overflow: hidden;
 }
 .ad-slot.tall { height: 280px; }
+.ad-real { height: auto; min-height: 90px; background: none; border: none; display: block; text-align: center; }
+.ad-real.tall { min-height: 250px; }
 
 /* Article */
 .tldr {
