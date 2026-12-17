@@ -12,7 +12,9 @@ interface Props {
 }
 const { title, description = SITE_DESCRIPTION, path = '/', type = 'website', image } = Astro.props;
 const canonical = new URL(path, SITE_URL).href;
-const ogImage = image ? new URL(image, SITE_URL).href : undefined;
+// Pages without their own image (homepage, about, categories) fall back to
+// the branded default so social shares always carry a picture.
+const ogImage = new URL(image ?? '/og-default.jpg', SITE_URL).href;
 const fullTitle = title === SITE_NAME ? `${SITE_NAME}: Small-space kitchen, cleaning & organisation` : `${title} | ${SITE_NAME}`;
 ---
 <!doctype html>
